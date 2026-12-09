@@ -4,13 +4,13 @@ on: [push]
 
 jobs:
     testdod:
-    runs_on: ubuntu-latest
-    steps:
-    - name: Pobranie kodu z repo
-      uses: actions/checkout@v4
-
-    - name: Wypisywanie wersji
-      run: python --version
-
-    - name: Uruchamianie
-      run: python tescik.py
+        runs_on: ubuntu-latest
+        steps:
+            - name: Pobranie kodu z repo
+              uses: actions/checkout@v4
+        
+            - name: Wypisywanie wersji
+              run: python --version
+        
+            - name: Uruchamianie
+              run: python tescik.py
