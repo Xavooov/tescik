@@ -14,4 +14,4 @@ jobs:
               run: python --version
         
             - name: Uruchamianie
-              run: python tescik.py
+              run: python dodawanie.py
