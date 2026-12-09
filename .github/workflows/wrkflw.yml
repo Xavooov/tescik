@@ -13,4 +13,4 @@ jobs:
       uses: python --version
 
     - name: Uruchamianie
-      uses: 
+      uses: tescik.py
