@@ -2,6 +2,7 @@ name: Sprawdzanie
 
 on: [push]
 
+
 jobs:
     testdod:
         runs-on: ubuntu-latest
