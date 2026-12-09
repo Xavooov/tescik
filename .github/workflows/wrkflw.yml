@@ -10,7 +10,7 @@ jobs:
       uses: actions/checkout@v4
 
     - name: Wypisywanie wersji
-      uses: python --version
+      run: python --version
 
     - name: Uruchamianie
-      uses: tescik.py
+      run: python tescik.py
